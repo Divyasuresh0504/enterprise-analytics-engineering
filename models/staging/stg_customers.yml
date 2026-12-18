@@ -1,0 +1,25 @@
+
+version: 2
+
+models:
+  - name: stg_customers
+    description: "Cleaned and standardized customer data"
+
+    columns:
+      - name: CUSTOMERID
+        description: "Unique customer identifier"
+        data_tests:
+          - unique
+          - not_null
+
+      - name: EMAIL
+        description: "Customer email in lowercase format"
+
+      - name: FIRST_NAME
+        description: "Standardized customer first name"
+
+      - name: LAST_NAME
+        description: "Standardized customer last name"
+
+      - name: SIGNUP_DATE
+        description: "Customer registration date"

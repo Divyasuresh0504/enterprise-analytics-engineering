@@ -1,0 +1,17 @@
+
+SELECT
+    ORDER_ID,
+    ORDER_DATE,
+    CUSTOMER_ID,
+    PRODUCT_ID,
+    QUANTITY,
+    UNIT_PRICE,
+    ORDER_TOTAL,
+    ORDER_STATUS,
+    PAYMENT_ID,
+    PAYMENT_DATE,
+    PAYMENT_METHOD,
+    PAYMENT_AMOUNT,
+    PAYMENT_STATUS
+
+FROM {{ ref('int_order_details') }}

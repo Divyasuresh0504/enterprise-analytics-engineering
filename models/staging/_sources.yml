@@ -1,0 +1,25 @@
+
+version: 2
+
+sources:
+  - name: ecommerce
+    description: "Raw e-commerce data stored in Snowflake"
+
+    database: RAW_DB
+    schema: ECOMMERCE_RAW
+
+    tables:
+      - name: raw_customers
+        description: "Raw customer information"
+
+      - name: raw_products
+        description: "Raw product information"
+
+      - name: raw_orders
+        description: "Raw order information"
+
+      - name: raw_payments
+        description: "Raw payment transactions"
+
+      - name: raw_shipments
+        description: "Raw shipment information"
