@@ -1,0 +1,20 @@
+
+version: 2
+
+models:
+  - name: fct_payments
+    description: "Fact table containing e-commerce payment transactions"
+
+    columns:
+      - name: PAYMENT_ID
+        data_tests:
+          - not_null
+          - unique
+
+      - name: ORDER_ID
+        data_tests:
+          - not_null
+
+      - name: PAYMENT_AMOUNT
+        data_tests:
+          - not_null

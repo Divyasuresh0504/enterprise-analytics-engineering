@@ -1,0 +1,6 @@
+CUSTOMERID,FIRSTNAME,LASTNAME,EMAIL,CITY,STATE,SIGNUPDATE
+101,Divya,Sree,DIVYA@GMAIL.COM,Chennai,Tamil Nadu,2025-01-10
+102,Arun,Kumar,arun@gmail.com,Bangalore,Karnataka,2025-02-15
+103,Priya,Sharma,PRIYA@GMAIL.COM,Hyderabad,Telangana,2025-03-20
+104,Rahul,Verma,,Mumbai,Maharashtra,2025-04-05
+105,Ananya,Rao,ananya@gmail.com,Chennai,Tamil Nadu,2025-05-12

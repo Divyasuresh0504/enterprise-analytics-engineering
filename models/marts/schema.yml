@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: dim_products
+    description: "Product dimension containing product details"
+    columns:
+      - name: PRODUCT_ID
+        description: "Unique product identifier"
+        data_tests:
+          - unique
+          - not_null
+
+      - name: PRODUCT_NAME
+        data_tests:
+          - not_null
+
+      - name: PRICE
+        data_tests:
+          - not_null

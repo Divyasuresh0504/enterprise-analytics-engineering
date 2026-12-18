@@ -1,0 +1,28 @@
+
+version: 2
+
+models:
+  - name: fct_orders
+    description: "E-commerce order transaction fact table"
+
+    columns:
+      - name: ORDER_ID
+        data_tests:
+          - not_null
+          - unique
+
+      - name: CUSTOMER_ID
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customers')
+                field: CUSTOMER_ID
+
+      - name: PRODUCT_ID
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_products')
+                field: PRODUCT_ID
